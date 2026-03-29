@@ -1,0 +1,11 @@
+### Create NE device
+POST http://localhost:8081/railmetrics-core/api/v1/devices
+Content-Type: application/json
+
+{
+  "name": "NE-SIM-01",
+  "type": "GENERIC",
+  "location": "Local Docker",
+  "baseUrl": "http://ne-simulator:8080",
+  "scrapeMode": "DIRECT"
+}
